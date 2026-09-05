@@ -1,4 +1,4 @@
-## Hey, I'm Aarav Parikh! 💻🐝
+## Hey, I'm Aarav Parikh 💻🐝
 
 I'm a student at the Georgia Institute of Technology studying Computer Science, interested in cybersecurity, AI safety, and security research. 🔐 I'm captivated with identifying robust systems and finding potential vulnerabilities. 💻
 
